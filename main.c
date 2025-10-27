@@ -10,7 +10,7 @@ int main()
 {
 	int pid;
 
-    printf("Hello world \n");
+    printf("This is new version \n");
 
 	pid=fork();
 	if (pid==0) {
