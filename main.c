@@ -1,0 +1,24 @@
+#include <stdio.h>
+#include <unistd.h>
+#include <stdlib.h>
+
+
+int father(int pid);
+int child(int pid);
+
+int main()
+{
+	int pid;
+
+    printf("Hello world \n");
+
+	pid=fork();
+	if (pid==0) {
+		// This is the child code
+		child(pid);
+	} else {
+		// This is the father  code
+		father(pid);
+	}
+
+}
