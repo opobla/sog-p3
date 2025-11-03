@@ -1,10 +1,10 @@
 #include <stdio.h>
 #include <unistd.h>
 #include <stdlib.h>
+#include "father.h"
+#include "child.h"
 
 
-int father(int pid);
-int child(int pid);
 
 int main()
 {
